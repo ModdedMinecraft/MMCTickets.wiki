@@ -4,7 +4,7 @@
 ________
 <table>
   <tr>
-    <th>Command <br>(Alias)</th>
+    <th>Command <br>(Alias)           </th>
     <th>Description</th>
     <th>Permission</th>
   </tr>
@@ -14,7 +14,7 @@ ________
     <td>None</td>
   </tr>
   <tr>
-    <td><code>ticket open [message]</code> <br><code>modreq [message]</code></td>
+    <td><code>ticket open [message]</code> <br><code>modreq [message]</code>            </td>
     <td>Open a ticket</td>
     <td><code>mmctickets.commands.open</code></td>
   </tr>
