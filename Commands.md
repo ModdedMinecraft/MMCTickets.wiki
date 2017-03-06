@@ -4,7 +4,7 @@
 ________
 <table>
   <tr>
-    <th>Command <br>(Alias)           </th>
+    <th>Command <br>(Alias)</th>
     <th>Description</th>
     <th>Permission</th>
   </tr>
@@ -14,14 +14,14 @@ ________
     <td>None</td>
   </tr>
   <tr>
-    <td><code>ticket open [message]</code> <br><code>modreq [message]</code>            </td>
+    <td><code>ticket open [message]</code> <br><hr><code>modreq [message]</code></td>
     <td>Open a ticket</td>
     <td><code>mmctickets.commands.open</code></td>
   </tr>
   <tr>
-    <td><code>ticket read/check (ticketID)</code> <br><code>check (ticketID)</code></td>
+    <td><code>ticket read/check (ticketID)</code> <br><hr><code>check (ticketID)</code></td>
     <td>Display a list of open tickets or more detail about a specified ticket</td>
-    <td><code>mmctickets.commands.read.self</code> (own tickets)<br><code>mmctickets.commands.read.all</code></td>
+    <td><code>mmctickets.commands.read.self</code> (own tickets)<br><hr><code>mmctickets.commands.read.all</code></td>
   </tr>
   <tr>
     <td><code>ticket check closed</code></td>
@@ -41,7 +41,7 @@ ________
   <tr>
     <td><code>ticket close [ticketID] (comment)</code></td>
     <td>Display a list of tickets you have opened</td>
-    <td><code>mmctickets.commands.read.self</code> (own tickets)<br><code>mmctickets.commands.read.all</code></td>
+    <td><code>mmctickets.commands.read.self</code> (own tickets)<br><hr><code>mmctickets.commands.read.all</code></td>
   </tr>
   <tr>
     <td><code>ticket reopen [ticketID]</code></td>
