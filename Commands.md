@@ -49,6 +49,11 @@ ________
     <td><code>mmctickets.commands.reopen</code></td>
   </tr>
   <tr>
+    <td><code>ticket comment [ticketID] [comment]</code></td>
+    <td>Add a comment to a ticket</td>
+    <td><code>mmcticket.commands.comment</code></td>
+  </tr>
+  <tr>
     <td><code>ticket claim [ticketID]</code></td>
     <td>Claim a ticket, telling the player and staff you are working on it</td>
     <td><code>mmcticket.commands.claim</code><br>
@@ -81,7 +86,7 @@ ________
     <td><code>mmcticket.commands.ban</code></td>
   </tr>
   <tr>
-    <td><code>ticket unban[player]</code></td>
+    <td><code>ticket unban [player]</code></td>
     <td>Unban a player to allow them to create tickets</td>
     <td><code>mmcticket.commands.ban</code></td>
   </tr>
